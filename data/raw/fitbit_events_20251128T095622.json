@@ -1,0 +1,2202 @@
+[
+  {
+    "user": {
+      "user_id": 1,
+      "age": 26,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1906,
+      "caloriesOut": 52,
+      "sedentaryMinutes": 34,
+      "lightlyActiveMinutes": 15,
+      "fairlyActiveMinutes": 15,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 55
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 2,
+      "age": 29,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1085,
+      "caloriesOut": 194,
+      "sedentaryMinutes": 50,
+      "lightlyActiveMinutes": 40,
+      "fairlyActiveMinutes": 9,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 67
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 3,
+      "age": 51,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 871,
+      "caloriesOut": 175,
+      "sedentaryMinutes": 7,
+      "lightlyActiveMinutes": 25,
+      "fairlyActiveMinutes": 0,
+      "veryActiveMinutes": 10
+    },
+    "heartrate": {
+      "restingHeartRate": 64
+    },
+    "sleep": {
+      "minutesAsleep": 13
+    }
+  },
+  {
+    "user": {
+      "user_id": 4,
+      "age": 20,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1442,
+      "caloriesOut": 115,
+      "sedentaryMinutes": 17,
+      "lightlyActiveMinutes": 26,
+      "fairlyActiveMinutes": 12,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 71
+    },
+    "sleep": {
+      "minutesAsleep": 48
+    }
+  },
+  {
+    "user": {
+      "user_id": 5,
+      "age": 52,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1887,
+      "caloriesOut": 184,
+      "sedentaryMinutes": 39,
+      "lightlyActiveMinutes": 14,
+      "fairlyActiveMinutes": 15,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 72
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 6,
+      "age": 52,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1005,
+      "caloriesOut": 110,
+      "sedentaryMinutes": 30,
+      "lightlyActiveMinutes": 2,
+      "fairlyActiveMinutes": 7,
+      "veryActiveMinutes": 0
+    },
+    "heartrate": {
+      "restingHeartRate": 66
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 7,
+      "age": 27,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1496,
+      "caloriesOut": 55,
+      "sedentaryMinutes": 20,
+      "lightlyActiveMinutes": 14,
+      "fairlyActiveMinutes": 20,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 79
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 8,
+      "age": 19,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 443,
+      "caloriesOut": 74,
+      "sedentaryMinutes": 6,
+      "lightlyActiveMinutes": 15,
+      "fairlyActiveMinutes": 11,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 61
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 9,
+      "age": 18,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1974,
+      "caloriesOut": 160,
+      "sedentaryMinutes": 25,
+      "lightlyActiveMinutes": 17,
+      "fairlyActiveMinutes": 14,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 75
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 10,
+      "age": 19,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1542,
+      "caloriesOut": 144,
+      "sedentaryMinutes": 54,
+      "lightlyActiveMinutes": 22,
+      "fairlyActiveMinutes": 12,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 68
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 11,
+      "age": 29,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 380,
+      "caloriesOut": 71,
+      "sedentaryMinutes": 12,
+      "lightlyActiveMinutes": 39,
+      "fairlyActiveMinutes": 0,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 60
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 12,
+      "age": 30,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 926,
+      "caloriesOut": 181,
+      "sedentaryMinutes": 10,
+      "lightlyActiveMinutes": 7,
+      "fairlyActiveMinutes": 9,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 79
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 13,
+      "age": 44,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 903,
+      "caloriesOut": 146,
+      "sedentaryMinutes": 45,
+      "lightlyActiveMinutes": 29,
+      "fairlyActiveMinutes": 16,
+      "veryActiveMinutes": 7
+    },
+    "heartrate": {
+      "restingHeartRate": 78
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 14,
+      "age": 24,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1185,
+      "caloriesOut": 157,
+      "sedentaryMinutes": 4,
+      "lightlyActiveMinutes": 14,
+      "fairlyActiveMinutes": 18,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 78
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 15,
+      "age": 50,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1701,
+      "caloriesOut": 114,
+      "sedentaryMinutes": 26,
+      "lightlyActiveMinutes": 4,
+      "fairlyActiveMinutes": 2,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 66
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 16,
+      "age": 32,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 960,
+      "caloriesOut": 174,
+      "sedentaryMinutes": 17,
+      "lightlyActiveMinutes": 11,
+      "fairlyActiveMinutes": 10,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 58
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 17,
+      "age": 20,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 815,
+      "caloriesOut": 63,
+      "sedentaryMinutes": 17,
+      "lightlyActiveMinutes": 26,
+      "fairlyActiveMinutes": 16,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 57
+    },
+    "sleep": {
+      "minutesAsleep": 29
+    }
+  },
+  {
+    "user": {
+      "user_id": 18,
+      "age": 36,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 290,
+      "caloriesOut": 77,
+      "sedentaryMinutes": 41,
+      "lightlyActiveMinutes": 30,
+      "fairlyActiveMinutes": 12,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 71
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 19,
+      "age": 37,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1252,
+      "caloriesOut": 93,
+      "sedentaryMinutes": 48,
+      "lightlyActiveMinutes": 36,
+      "fairlyActiveMinutes": 5,
+      "veryActiveMinutes": 10
+    },
+    "heartrate": {
+      "restingHeartRate": 68
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 20,
+      "age": 50,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1142,
+      "caloriesOut": 168,
+      "sedentaryMinutes": 53,
+      "lightlyActiveMinutes": 0,
+      "fairlyActiveMinutes": 18,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 56
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 21,
+      "age": 46,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1812,
+      "caloriesOut": 184,
+      "sedentaryMinutes": 56,
+      "lightlyActiveMinutes": 8,
+      "fairlyActiveMinutes": 15,
+      "veryActiveMinutes": 7
+    },
+    "heartrate": {
+      "restingHeartRate": 76
+    },
+    "sleep": {
+      "minutesAsleep": 43
+    }
+  },
+  {
+    "user": {
+      "user_id": 22,
+      "age": 33,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 803,
+      "caloriesOut": 106,
+      "sedentaryMinutes": 51,
+      "lightlyActiveMinutes": 35,
+      "fairlyActiveMinutes": 4,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 73
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 23,
+      "age": 23,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1558,
+      "caloriesOut": 188,
+      "sedentaryMinutes": 30,
+      "lightlyActiveMinutes": 22,
+      "fairlyActiveMinutes": 6,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 80
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 24,
+      "age": 20,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1749,
+      "caloriesOut": 147,
+      "sedentaryMinutes": 51,
+      "lightlyActiveMinutes": 8,
+      "fairlyActiveMinutes": 8,
+      "veryActiveMinutes": 10
+    },
+    "heartrate": {
+      "restingHeartRate": 73
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 25,
+      "age": 30,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 323,
+      "caloriesOut": 144,
+      "sedentaryMinutes": 5,
+      "lightlyActiveMinutes": 13,
+      "fairlyActiveMinutes": 5,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 61
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 26,
+      "age": 20,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 983,
+      "caloriesOut": 173,
+      "sedentaryMinutes": 38,
+      "lightlyActiveMinutes": 12,
+      "fairlyActiveMinutes": 3,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 63
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 27,
+      "age": 41,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1838,
+      "caloriesOut": 197,
+      "sedentaryMinutes": 2,
+      "lightlyActiveMinutes": 6,
+      "fairlyActiveMinutes": 15,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 65
+    },
+    "sleep": {
+      "minutesAsleep": 25
+    }
+  },
+  {
+    "user": {
+      "user_id": 28,
+      "age": 37,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1918,
+      "caloriesOut": 179,
+      "sedentaryMinutes": 43,
+      "lightlyActiveMinutes": 11,
+      "fairlyActiveMinutes": 17,
+      "veryActiveMinutes": 0
+    },
+    "heartrate": {
+      "restingHeartRate": 68
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 29,
+      "age": 42,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 164,
+      "caloriesOut": 174,
+      "sedentaryMinutes": 40,
+      "lightlyActiveMinutes": 40,
+      "fairlyActiveMinutes": 2,
+      "veryActiveMinutes": 10
+    },
+    "heartrate": {
+      "restingHeartRate": 80
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 30,
+      "age": 44,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 654,
+      "caloriesOut": 111,
+      "sedentaryMinutes": 36,
+      "lightlyActiveMinutes": 27,
+      "fairlyActiveMinutes": 12,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 63
+    },
+    "sleep": {
+      "minutesAsleep": 29
+    }
+  },
+  {
+    "user": {
+      "user_id": 31,
+      "age": 54,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 510,
+      "caloriesOut": 140,
+      "sedentaryMinutes": 4,
+      "lightlyActiveMinutes": 22,
+      "fairlyActiveMinutes": 14,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 71
+    },
+    "sleep": {
+      "minutesAsleep": 15
+    }
+  },
+  {
+    "user": {
+      "user_id": 32,
+      "age": 27,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1298,
+      "caloriesOut": 60,
+      "sedentaryMinutes": 6,
+      "lightlyActiveMinutes": 21,
+      "fairlyActiveMinutes": 13,
+      "veryActiveMinutes": 0
+    },
+    "heartrate": {
+      "restingHeartRate": 68
+    },
+    "sleep": {
+      "minutesAsleep": 60
+    }
+  },
+  {
+    "user": {
+      "user_id": 33,
+      "age": 41,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 703,
+      "caloriesOut": 119,
+      "sedentaryMinutes": 40,
+      "lightlyActiveMinutes": 34,
+      "fairlyActiveMinutes": 2,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 69
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 34,
+      "age": 39,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1165,
+      "caloriesOut": 144,
+      "sedentaryMinutes": 24,
+      "lightlyActiveMinutes": 14,
+      "fairlyActiveMinutes": 9,
+      "veryActiveMinutes": 1
+    },
+    "heartrate": {
+      "restingHeartRate": 61
+    },
+    "sleep": {
+      "minutesAsleep": 49
+    }
+  },
+  {
+    "user": {
+      "user_id": 35,
+      "age": 33,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1674,
+      "caloriesOut": 131,
+      "sedentaryMinutes": 31,
+      "lightlyActiveMinutes": 6,
+      "fairlyActiveMinutes": 15,
+      "veryActiveMinutes": 2
+    },
+    "heartrate": {
+      "restingHeartRate": 69
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 36,
+      "age": 20,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 660,
+      "caloriesOut": 119,
+      "sedentaryMinutes": 34,
+      "lightlyActiveMinutes": 16,
+      "fairlyActiveMinutes": 4,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 76
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 37,
+      "age": 20,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1495,
+      "caloriesOut": 180,
+      "sedentaryMinutes": 8,
+      "lightlyActiveMinutes": 38,
+      "fairlyActiveMinutes": 2,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 67
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 38,
+      "age": 24,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1599,
+      "caloriesOut": 121,
+      "sedentaryMinutes": 37,
+      "lightlyActiveMinutes": 40,
+      "fairlyActiveMinutes": 8,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 72
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 39,
+      "age": 42,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1904,
+      "caloriesOut": 64,
+      "sedentaryMinutes": 57,
+      "lightlyActiveMinutes": 24,
+      "fairlyActiveMinutes": 16,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 68
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 40,
+      "age": 27,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1903,
+      "caloriesOut": 160,
+      "sedentaryMinutes": 42,
+      "lightlyActiveMinutes": 25,
+      "fairlyActiveMinutes": 8,
+      "veryActiveMinutes": 7
+    },
+    "heartrate": {
+      "restingHeartRate": 80
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 41,
+      "age": 29,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1600,
+      "caloriesOut": 142,
+      "sedentaryMinutes": 28,
+      "lightlyActiveMinutes": 31,
+      "fairlyActiveMinutes": 13,
+      "veryActiveMinutes": 7
+    },
+    "heartrate": {
+      "restingHeartRate": 80
+    },
+    "sleep": {
+      "minutesAsleep": 38
+    }
+  },
+  {
+    "user": {
+      "user_id": 42,
+      "age": 45,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1455,
+      "caloriesOut": 74,
+      "sedentaryMinutes": 24,
+      "lightlyActiveMinutes": 39,
+      "fairlyActiveMinutes": 19,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 78
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 43,
+      "age": 24,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 41,
+      "caloriesOut": 66,
+      "sedentaryMinutes": 7,
+      "lightlyActiveMinutes": 5,
+      "fairlyActiveMinutes": 6,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 60
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 44,
+      "age": 37,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 927,
+      "caloriesOut": 101,
+      "sedentaryMinutes": 2,
+      "lightlyActiveMinutes": 11,
+      "fairlyActiveMinutes": 4,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 57
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 45,
+      "age": 41,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 311,
+      "caloriesOut": 163,
+      "sedentaryMinutes": 47,
+      "lightlyActiveMinutes": 21,
+      "fairlyActiveMinutes": 9,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 65
+    },
+    "sleep": {
+      "minutesAsleep": 44
+    }
+  },
+  {
+    "user": {
+      "user_id": 46,
+      "age": 48,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1260,
+      "caloriesOut": 198,
+      "sedentaryMinutes": 47,
+      "lightlyActiveMinutes": 33,
+      "fairlyActiveMinutes": 6,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 64
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 47,
+      "age": 45,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1070,
+      "caloriesOut": 154,
+      "sedentaryMinutes": 24,
+      "lightlyActiveMinutes": 23,
+      "fairlyActiveMinutes": 2,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 67
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 48,
+      "age": 47,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1708,
+      "caloriesOut": 124,
+      "sedentaryMinutes": 33,
+      "lightlyActiveMinutes": 6,
+      "fairlyActiveMinutes": 11,
+      "veryActiveMinutes": 0
+    },
+    "heartrate": {
+      "restingHeartRate": 61
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 49,
+      "age": 33,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 161,
+      "caloriesOut": 127,
+      "sedentaryMinutes": 0,
+      "lightlyActiveMinutes": 26,
+      "fairlyActiveMinutes": 4,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 62
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 50,
+      "age": 49,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 276,
+      "caloriesOut": 79,
+      "sedentaryMinutes": 23,
+      "lightlyActiveMinutes": 26,
+      "fairlyActiveMinutes": 4,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 75
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 51,
+      "age": 47,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1461,
+      "caloriesOut": 84,
+      "sedentaryMinutes": 9,
+      "lightlyActiveMinutes": 38,
+      "fairlyActiveMinutes": 5,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 79
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 52,
+      "age": 42,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 808,
+      "caloriesOut": 192,
+      "sedentaryMinutes": 35,
+      "lightlyActiveMinutes": 12,
+      "fairlyActiveMinutes": 10,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 66
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 53,
+      "age": 41,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1123,
+      "caloriesOut": 171,
+      "sedentaryMinutes": 33,
+      "lightlyActiveMinutes": 36,
+      "fairlyActiveMinutes": 1,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 64
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 54,
+      "age": 19,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1224,
+      "caloriesOut": 159,
+      "sedentaryMinutes": 35,
+      "lightlyActiveMinutes": 15,
+      "fairlyActiveMinutes": 14,
+      "veryActiveMinutes": 0
+    },
+    "heartrate": {
+      "restingHeartRate": 58
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 55,
+      "age": 45,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 102,
+      "caloriesOut": 170,
+      "sedentaryMinutes": 47,
+      "lightlyActiveMinutes": 4,
+      "fairlyActiveMinutes": 19,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 69
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 56,
+      "age": 21,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 450,
+      "caloriesOut": 104,
+      "sedentaryMinutes": 56,
+      "lightlyActiveMinutes": 14,
+      "fairlyActiveMinutes": 8,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 76
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 57,
+      "age": 32,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 874,
+      "caloriesOut": 152,
+      "sedentaryMinutes": 4,
+      "lightlyActiveMinutes": 10,
+      "fairlyActiveMinutes": 14,
+      "veryActiveMinutes": 0
+    },
+    "heartrate": {
+      "restingHeartRate": 61
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 58,
+      "age": 31,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 334,
+      "caloriesOut": 79,
+      "sedentaryMinutes": 56,
+      "lightlyActiveMinutes": 1,
+      "fairlyActiveMinutes": 1,
+      "veryActiveMinutes": 0
+    },
+    "heartrate": {
+      "restingHeartRate": 66
+    },
+    "sleep": {
+      "minutesAsleep": 53
+    }
+  },
+  {
+    "user": {
+      "user_id": 59,
+      "age": 33,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 132,
+      "caloriesOut": 177,
+      "sedentaryMinutes": 49,
+      "lightlyActiveMinutes": 1,
+      "fairlyActiveMinutes": 9,
+      "veryActiveMinutes": 10
+    },
+    "heartrate": {
+      "restingHeartRate": 67
+    },
+    "sleep": {
+      "minutesAsleep": 26
+    }
+  },
+  {
+    "user": {
+      "user_id": 60,
+      "age": 51,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 402,
+      "caloriesOut": 73,
+      "sedentaryMinutes": 19,
+      "lightlyActiveMinutes": 3,
+      "fairlyActiveMinutes": 17,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 65
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 61,
+      "age": 52,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 776,
+      "caloriesOut": 73,
+      "sedentaryMinutes": 24,
+      "lightlyActiveMinutes": 15,
+      "fairlyActiveMinutes": 13,
+      "veryActiveMinutes": 2
+    },
+    "heartrate": {
+      "restingHeartRate": 70
+    },
+    "sleep": {
+      "minutesAsleep": 54
+    }
+  },
+  {
+    "user": {
+      "user_id": 62,
+      "age": 37,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 133,
+      "caloriesOut": 170,
+      "sedentaryMinutes": 43,
+      "lightlyActiveMinutes": 32,
+      "fairlyActiveMinutes": 9,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 65
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 63,
+      "age": 19,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 478,
+      "caloriesOut": 152,
+      "sedentaryMinutes": 39,
+      "lightlyActiveMinutes": 28,
+      "fairlyActiveMinutes": 8,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 57
+    },
+    "sleep": {
+      "minutesAsleep": 34
+    }
+  },
+  {
+    "user": {
+      "user_id": 64,
+      "age": 20,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 546,
+      "caloriesOut": 51,
+      "sedentaryMinutes": 60,
+      "lightlyActiveMinutes": 37,
+      "fairlyActiveMinutes": 10,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 70
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 65,
+      "age": 52,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1224,
+      "caloriesOut": 124,
+      "sedentaryMinutes": 31,
+      "lightlyActiveMinutes": 13,
+      "fairlyActiveMinutes": 4,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 71
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 66,
+      "age": 48,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1705,
+      "caloriesOut": 141,
+      "sedentaryMinutes": 21,
+      "lightlyActiveMinutes": 2,
+      "fairlyActiveMinutes": 17,
+      "veryActiveMinutes": 7
+    },
+    "heartrate": {
+      "restingHeartRate": 73
+    },
+    "sleep": {
+      "minutesAsleep": 13
+    }
+  },
+  {
+    "user": {
+      "user_id": 67,
+      "age": 46,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1472,
+      "caloriesOut": 55,
+      "sedentaryMinutes": 56,
+      "lightlyActiveMinutes": 17,
+      "fairlyActiveMinutes": 19,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 58
+    },
+    "sleep": {
+      "minutesAsleep": 23
+    }
+  },
+  {
+    "user": {
+      "user_id": 68,
+      "age": 49,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1654,
+      "caloriesOut": 74,
+      "sedentaryMinutes": 43,
+      "lightlyActiveMinutes": 32,
+      "fairlyActiveMinutes": 12,
+      "veryActiveMinutes": 1
+    },
+    "heartrate": {
+      "restingHeartRate": 56
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 69,
+      "age": 46,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 229,
+      "caloriesOut": 179,
+      "sedentaryMinutes": 47,
+      "lightlyActiveMinutes": 22,
+      "fairlyActiveMinutes": 11,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 57
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 70,
+      "age": 42,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1229,
+      "caloriesOut": 53,
+      "sedentaryMinutes": 60,
+      "lightlyActiveMinutes": 6,
+      "fairlyActiveMinutes": 11,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 69
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 71,
+      "age": 18,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 880,
+      "caloriesOut": 198,
+      "sedentaryMinutes": 50,
+      "lightlyActiveMinutes": 34,
+      "fairlyActiveMinutes": 5,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 71
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 72,
+      "age": 24,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 127,
+      "caloriesOut": 62,
+      "sedentaryMinutes": 44,
+      "lightlyActiveMinutes": 16,
+      "fairlyActiveMinutes": 12,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 71
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 73,
+      "age": 21,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 774,
+      "caloriesOut": 133,
+      "sedentaryMinutes": 53,
+      "lightlyActiveMinutes": 6,
+      "fairlyActiveMinutes": 1,
+      "veryActiveMinutes": 2
+    },
+    "heartrate": {
+      "restingHeartRate": 67
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 74,
+      "age": 32,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 628,
+      "caloriesOut": 116,
+      "sedentaryMinutes": 57,
+      "lightlyActiveMinutes": 4,
+      "fairlyActiveMinutes": 14,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 69
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 75,
+      "age": 33,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 148,
+      "caloriesOut": 192,
+      "sedentaryMinutes": 41,
+      "lightlyActiveMinutes": 9,
+      "fairlyActiveMinutes": 1,
+      "veryActiveMinutes": 0
+    },
+    "heartrate": {
+      "restingHeartRate": 56
+    },
+    "sleep": {
+      "minutesAsleep": 29
+    }
+  },
+  {
+    "user": {
+      "user_id": 76,
+      "age": 33,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1393,
+      "caloriesOut": 71,
+      "sedentaryMinutes": 7,
+      "lightlyActiveMinutes": 36,
+      "fairlyActiveMinutes": 8,
+      "veryActiveMinutes": 7
+    },
+    "heartrate": {
+      "restingHeartRate": 66
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 77,
+      "age": 50,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 572,
+      "caloriesOut": 117,
+      "sedentaryMinutes": 36,
+      "lightlyActiveMinutes": 30,
+      "fairlyActiveMinutes": 8,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 79
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 78,
+      "age": 21,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 466,
+      "caloriesOut": 164,
+      "sedentaryMinutes": 39,
+      "lightlyActiveMinutes": 2,
+      "fairlyActiveMinutes": 20,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 61
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 79,
+      "age": 52,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 959,
+      "caloriesOut": 120,
+      "sedentaryMinutes": 27,
+      "lightlyActiveMinutes": 22,
+      "fairlyActiveMinutes": 15,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 58
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 80,
+      "age": 29,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1813,
+      "caloriesOut": 147,
+      "sedentaryMinutes": 54,
+      "lightlyActiveMinutes": 11,
+      "fairlyActiveMinutes": 17,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 65
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 81,
+      "age": 31,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 95,
+      "caloriesOut": 146,
+      "sedentaryMinutes": 1,
+      "lightlyActiveMinutes": 36,
+      "fairlyActiveMinutes": 4,
+      "veryActiveMinutes": 2
+    },
+    "heartrate": {
+      "restingHeartRate": 55
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 82,
+      "age": 19,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1030,
+      "caloriesOut": 111,
+      "sedentaryMinutes": 23,
+      "lightlyActiveMinutes": 12,
+      "fairlyActiveMinutes": 5,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 67
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 83,
+      "age": 20,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 295,
+      "caloriesOut": 107,
+      "sedentaryMinutes": 60,
+      "lightlyActiveMinutes": 11,
+      "fairlyActiveMinutes": 20,
+      "veryActiveMinutes": 2
+    },
+    "heartrate": {
+      "restingHeartRate": 79
+    },
+    "sleep": {
+      "minutesAsleep": 21
+    }
+  },
+  {
+    "user": {
+      "user_id": 84,
+      "age": 35,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 897,
+      "caloriesOut": 114,
+      "sedentaryMinutes": 47,
+      "lightlyActiveMinutes": 36,
+      "fairlyActiveMinutes": 19,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 74
+    },
+    "sleep": {
+      "minutesAsleep": 35
+    }
+  },
+  {
+    "user": {
+      "user_id": 85,
+      "age": 40,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1363,
+      "caloriesOut": 68,
+      "sedentaryMinutes": 36,
+      "lightlyActiveMinutes": 40,
+      "fairlyActiveMinutes": 5,
+      "veryActiveMinutes": 10
+    },
+    "heartrate": {
+      "restingHeartRate": 71
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 86,
+      "age": 18,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 33,
+      "caloriesOut": 169,
+      "sedentaryMinutes": 26,
+      "lightlyActiveMinutes": 9,
+      "fairlyActiveMinutes": 6,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 72
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 87,
+      "age": 31,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 469,
+      "caloriesOut": 182,
+      "sedentaryMinutes": 3,
+      "lightlyActiveMinutes": 6,
+      "fairlyActiveMinutes": 8,
+      "veryActiveMinutes": 10
+    },
+    "heartrate": {
+      "restingHeartRate": 80
+    },
+    "sleep": {
+      "minutesAsleep": 29
+    }
+  },
+  {
+    "user": {
+      "user_id": 88,
+      "age": 19,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 42,
+      "caloriesOut": 65,
+      "sedentaryMinutes": 31,
+      "lightlyActiveMinutes": 31,
+      "fairlyActiveMinutes": 5,
+      "veryActiveMinutes": 9
+    },
+    "heartrate": {
+      "restingHeartRate": 58
+    },
+    "sleep": {
+      "minutesAsleep": 17
+    }
+  },
+  {
+    "user": {
+      "user_id": 89,
+      "age": 35,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1448,
+      "caloriesOut": 165,
+      "sedentaryMinutes": 29,
+      "lightlyActiveMinutes": 36,
+      "fairlyActiveMinutes": 4,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 75
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 90,
+      "age": 41,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1459,
+      "caloriesOut": 91,
+      "sedentaryMinutes": 37,
+      "lightlyActiveMinutes": 40,
+      "fairlyActiveMinutes": 17,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 64
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 91,
+      "age": 33,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 551,
+      "caloriesOut": 103,
+      "sedentaryMinutes": 52,
+      "lightlyActiveMinutes": 32,
+      "fairlyActiveMinutes": 19,
+      "veryActiveMinutes": 8
+    },
+    "heartrate": {
+      "restingHeartRate": 70
+    },
+    "sleep": {
+      "minutesAsleep": 17
+    }
+  },
+  {
+    "user": {
+      "user_id": 92,
+      "age": 42,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1022,
+      "caloriesOut": 161,
+      "sedentaryMinutes": 2,
+      "lightlyActiveMinutes": 16,
+      "fairlyActiveMinutes": 17,
+      "veryActiveMinutes": 0
+    },
+    "heartrate": {
+      "restingHeartRate": 67
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 93,
+      "age": 50,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 477,
+      "caloriesOut": 108,
+      "sedentaryMinutes": 48,
+      "lightlyActiveMinutes": 38,
+      "fairlyActiveMinutes": 12,
+      "veryActiveMinutes": 5
+    },
+    "heartrate": {
+      "restingHeartRate": 57
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 94,
+      "age": 49,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 1931,
+      "caloriesOut": 184,
+      "sedentaryMinutes": 51,
+      "lightlyActiveMinutes": 21,
+      "fairlyActiveMinutes": 0,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 70
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 95,
+      "age": 49,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 918,
+      "caloriesOut": 101,
+      "sedentaryMinutes": 11,
+      "lightlyActiveMinutes": 25,
+      "fairlyActiveMinutes": 7,
+      "veryActiveMinutes": 1
+    },
+    "heartrate": {
+      "restingHeartRate": 71
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 96,
+      "age": 45,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 382,
+      "caloriesOut": 52,
+      "sedentaryMinutes": 18,
+      "lightlyActiveMinutes": 6,
+      "fairlyActiveMinutes": 5,
+      "veryActiveMinutes": 2
+    },
+    "heartrate": {
+      "restingHeartRate": 74
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 97,
+      "age": 36,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 294,
+      "caloriesOut": 173,
+      "sedentaryMinutes": 50,
+      "lightlyActiveMinutes": 28,
+      "fairlyActiveMinutes": 10,
+      "veryActiveMinutes": 3
+    },
+    "heartrate": {
+      "restingHeartRate": 78
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 98,
+      "age": 35,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 822,
+      "caloriesOut": 53,
+      "sedentaryMinutes": 31,
+      "lightlyActiveMinutes": 21,
+      "fairlyActiveMinutes": 3,
+      "veryActiveMinutes": 1
+    },
+    "heartrate": {
+      "restingHeartRate": 57
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 99,
+      "age": 49,
+      "gender": "MALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 959,
+      "caloriesOut": 94,
+      "sedentaryMinutes": 60,
+      "lightlyActiveMinutes": 37,
+      "fairlyActiveMinutes": 8,
+      "veryActiveMinutes": 4
+    },
+    "heartrate": {
+      "restingHeartRate": 80
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  },
+  {
+    "user": {
+      "user_id": 100,
+      "age": 39,
+      "gender": "FEMALE"
+    },
+    "timestamp": "2025-11-28T09:56:22.826462",
+    "activity": {
+      "steps": 917,
+      "caloriesOut": 74,
+      "sedentaryMinutes": 50,
+      "lightlyActiveMinutes": 15,
+      "fairlyActiveMinutes": 6,
+      "veryActiveMinutes": 6
+    },
+    "heartrate": {
+      "restingHeartRate": 64
+    },
+    "sleep": {
+      "minutesAsleep": 0
+    }
+  }
+]
